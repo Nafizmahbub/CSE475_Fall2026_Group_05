@@ -1,0 +1,7 @@
+﻿Model,Class,Support,Precision,Recall,F1
+mBERT,negative,101,0.8488,0.7228,0.7807
+mBERT,neutral,60,0.7442,0.5333,0.6214
+mBERT,positive,646,0.9277,0.9737,0.9502
+XLM-R,negative,101,0.9247,0.8515,0.8866
+XLM-R,neutral,60,0.6351,0.7833,0.7015
+XLM-R,positive,646,0.9656,0.9567,0.9611
